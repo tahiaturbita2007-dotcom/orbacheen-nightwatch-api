@@ -41,7 +41,3 @@ Returns service readiness status.
 {
   "status": "ok"
 }
-
-## 👥 Team Orbacheen
-- **Maksud Jahan** — AI Prompting
-- **Tahiat Tarannum Urbita** — Backend Architecture, Rule Engine & State Management
